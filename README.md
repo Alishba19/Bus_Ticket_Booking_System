@@ -1,6 +1,6 @@
 # Bus_Ticket_Booking_System🚌
 
-## About the Project
+## 💻About the Project
 The Bus Ticket Booking System is a Python-based desktop application developed using Tkinter. It allows users to book bus tickets, select seats, view available seats, and generate digital tickets.
 
 ## Features
@@ -14,11 +14,11 @@ The Bus Ticket Booking System is a Python-based desktop application developed us
 - Display digital ticket
 - Save booking records in a JSON file
 
-## Technologies Used
-- Python
-- Tkinter
-- JSON
-- UUID
+ ## 🛠️ Technologies Used
+- 🐍 Python
+- 🖥️ Tkinter
+- 📂 JSON
+- 🔐 UUID
 
 ## How to Run
 1. Clone this repository:
@@ -44,4 +44,7 @@ Bus_Ticket_Booking_System/
 This project was created to practice Python programming, GUI development, functions, loops, lists, dictionaries, and file handling.
 
 ## Author
-Alishba
+Alishba 👩‍💻
+
+---
+⭐ Thank you for visiting my project!
